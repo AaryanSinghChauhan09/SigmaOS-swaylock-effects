@@ -1,6 +1,6 @@
 ---
 name: sigmaos-swaylock-effects-maintenance
-description: Maintain SigmaOS-swaylock-effects (system): SigmaOS SigmaOS-swaylock-effects component
+description: "Maintain SigmaOS-swaylock-effects (system): SigmaOS SigmaOS-swaylock-effects component"
 ---
 
 # SigmaOS-swaylock-effects Maintenance & Parity Skill
