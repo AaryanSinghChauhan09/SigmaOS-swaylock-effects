@@ -3,7 +3,7 @@ name = "SigmaOS-swaylock-effects"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-swaylock-effects component"
+description = "swaylock-effects — SigmaOS lock-screen effect preset manager"
 upstream = []
 
 [contract]
