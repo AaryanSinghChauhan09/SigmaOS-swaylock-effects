@@ -1,6 +1,6 @@
 # SigmaOS-swaylock-effects
 
-SigmaOS SigmaOS-swaylock-effects component
+swaylock-effects — SigmaOS lock-screen effect preset manager.
 
 ## Overview
 
