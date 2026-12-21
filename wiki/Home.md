@@ -4,7 +4,7 @@ swaylock-effects — SigmaOS lock-screen effect preset manager.
 
 ## Overview
 
-`SigmaOS-swaylock-effects` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-swaylock-effects` — swaylock-effects — SigmaOS lock-screen effect preset manager. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
