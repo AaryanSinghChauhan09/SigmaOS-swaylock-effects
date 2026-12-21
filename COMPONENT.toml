@@ -7,7 +7,7 @@ description = "swaylock-effects — SigmaOS lock-screen effect preset manager"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-swaylock-effects"]
 depends_on = []
 
 [maturity]
