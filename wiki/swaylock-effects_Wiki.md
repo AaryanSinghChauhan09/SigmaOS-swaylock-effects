@@ -4,7 +4,7 @@ swaylock-effects — SigmaOS lock-screen effect preset manager
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-swaylock-effects`
 - **Maturity:** Implemented
 - **Language:** rust
 
