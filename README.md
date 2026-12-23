@@ -1,6 +1,6 @@
 # SigmaOS-swaylock-effects
 
-- **Description:** swaylock-effects — SigmaOS lock-screen effect preset manager
+- **Description:** SigmaOS lock-screen effect preset manager
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~854 non-empty LOC
 - **Tests:** `tests/` present

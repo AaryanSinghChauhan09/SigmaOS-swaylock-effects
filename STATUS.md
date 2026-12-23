@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** swaylock-effects — SigmaOS lock-screen effect preset manager
+- **Description:** SigmaOS lock-screen effect preset manager
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-swaylock-effects` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
