@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-swaylock-effects
-- **Description:** swaylock-effects — SigmaOS lock-screen effect preset manager
+- **Description:** Lock-screen effect preset manager
 - **Implementation:** Rust — 4 source file(s), ~864 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
-- **Working tree:** clean
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Working tree:** 5 uncommitted change(s)
 
 ## Connection status
 
